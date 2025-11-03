@@ -1,0 +1,20 @@
+{
+    "seg_masks_root": "/home/zmao16/dataset/seg_masks",
+    "videos_root": "/home/zmao16/dataset/videos",
+    "output_dir": "./outputs",
+    "img_size": [
+        256,
+        256
+    ],
+    "batch_size": 8,
+    "num_epochs": 10,
+    "learning_rate": 0.0001,
+    "num_classes": 2,
+    "device": "cuda",
+    "use_pretrain": true,
+    "deep_supervision": true,
+    "mixed_precision": true,
+    "save_val_overlays": true,
+    "val_overlay_dir": "./outputs/val_overlays",
+    "val_overlay_limit": 24
+}

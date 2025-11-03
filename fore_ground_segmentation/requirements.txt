@@ -1,0 +1,38 @@
+# Core scientific stack
+numpy==1.26.4
+scipy
+pandas
+scikit-learn
+
+# Deep learning
+torch==2.1.0+cu118
+torchvision==0.16.0+cu118
+torchaudio==2.1.0+cu118
+# If CUDA 12.x, use cu121 builds instead.
+
+# Image processing & augmentation
+opencv-python
+albumentations==1.4.7
+albumentations[imgaug]
+Pillow
+
+# Visualization & progress tracking
+matplotlib
+tqdm
+seaborn
+
+# Model building & transformers
+timm==1.0.11
+einops
+mamba-ssm  # selective scan ops for Mamba
+# Optional: if using selective_scan_ref debugging
+# mamba-ssm @ git+https://github.com/state-spaces/mamba.git
+
+# Medical imaging / nnUNet / MONAI
+monai==1.3.1
+nnunetv2==2.3.1
+
+# Config & utility
+PyYAML
+json5
+pathlib
